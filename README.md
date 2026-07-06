@@ -266,10 +266,10 @@ Contributions are welcome! Areas for contribution:
 This project is open-source. Please check the repository for license details.
 
 ## 🧑‍💻 Author
-**Name:** Rama Chandra Kashyap Mamidipalli  
-**Email:** kashyapmrc@gmail.com  
-**LinkedIn:** https://www.linkedin.com/in/kashyapmrc/  
-**GitHub:** https://github.com/kashyap0729
+**Name:** Sreekar Regulavalasa 
+**Email:** rsreekar1112@gmail.com
+**LinkedIn:** https://www.linkedin.com/in/sreekar-regulavalasa
+**GitHub:** https://github.com/sreekar1112
 
 ---
 
