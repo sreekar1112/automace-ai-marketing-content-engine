@@ -272,6 +272,6 @@ This project is open-source. Please check the repository for license details.
 **GitHub:** https://github.com/sreekar1112
 ---
 
-**⭐ Star this repo if you find it useful!**
+
 
 
